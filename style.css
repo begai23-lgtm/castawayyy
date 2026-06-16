@@ -1,0 +1,219 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  background-color: rgb(24, 23, 23);
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+
+  h1 {
+    color: aliceblue;
+  }
+
+  .headerNaw {
+    a {
+      color: aliceblue;
+      text-decoration: none;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 17px;
+      line-height: 27px;
+      letter-spacing: 0%;
+    }
+  }
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 90px;
+  align-items: center;
+}
+
+.eps {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+
+  h1 {
+    color: aliceblue;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 50px;
+    line-height: 79.2px;
+    letter-spacing: 2.88px;
+  }
+  .epsbut {
+    color: aliceblue;
+    background: #118da8;
+    padding: 15px 65px;
+    border: none;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  width: 1337px;
+  height: 545px;
+  margin: 80px 0;
+
+  .frame {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: black;
+    margin: 40px;
+
+    h4 {
+      background-color: rgb(53, 51, 51);
+      width: 45px;
+      color: aliceblue;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 18px;
+      line-height: 27px;
+      letter-spacing: 0%;
+    }
+    h3 {
+      background-color: black;
+      color: #118da8;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 17px;
+      line-height: 27px;
+      letter-spacing: 0%;
+    }
+
+    h1 {
+      background-color: black;
+      color: aliceblue;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 64px;
+      line-height: 70.4px;
+      letter-spacing: 2.56px;
+    }
+    p {
+      background-color: black;
+      color: aliceblue;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 22px;
+      line-height: 33px;
+      letter-spacing: 0%;
+    }
+
+    .cardbut {
+      background-color: black;
+      color: aliceblue;
+      background: #118da8;
+      border-top-left-radius: 10px;
+      border-bottom-left-radius: 10px;
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+      padding: 15px 50px;
+    }
+  }
+}
+
+.jacob {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin-top: 100px;
+
+  .about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    h4 {
+      color: #118da8;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 18px;
+      line-height: 27px;
+      letter-spacing: 0%;
+    }
+
+    h1 {
+      color: aliceblue;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 65px;
+      line-height: 79.2px;
+      letter-spacing: 2.88px;
+    }
+
+    p {
+      color: aliceblue;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 22px;
+      line-height: 33px;
+      letter-spacing: 0%;
+    }
+  }
+}
+
+.in {
+  margin-top: 100px;
+
+  h4 {
+    color: #118da8;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0%;
+  }
+  h1 {
+    color: aliceblue;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 72px;
+    line-height: 79.2px;
+    letter-spacing: 2.88px;
+  }
+
+  .third {
+    display: flex;
+    justify-content: space-between;
+    
+
+    input {
+      width: 500px;
+      height: 62px;
+      top: 0.13px;
+      opacity: 1;
+      border-radius: 6px;
+      border-width: 1px;
+    }
+
+    .inbut {
+      background: #118da8;
+      color: aliceblue;
+      width: 89.4857177734375;
+      height: 48;
+      top: 204.13px;
+      opacity: 1;
+      border-radius: 6px;
+    }
+  }
+}
